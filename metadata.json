@@ -1,0 +1,7 @@
+{
+  "name": "e-Absensi Siswa",
+  "description": "A comprehensive dashboard for school teachers and admins to monitor student attendance and lateness patterns using Google Sheets data and Gemini AI for trend analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
